@@ -25,21 +25,20 @@ const ABOUT_TEXT_FIRST_SECTION = (
 const ABOUT_TEXT_SECOND_SECTION = (
   <>
     It started with a pandemic. I'm sure you know which one I'm talking about.
-    But anyways, it literally took something as disruptive as a pandemic to
-    shake up my life in education and make think outside the box. Coding. I was
-    always convinced that I was a “right-brained” thinker, that numbers and
-    computers were scary. But scarier than numbers and computers were the
-    thoughts of a never-ending pandemic and non-stop zoom rooms and the
-    overplayed question that even today still lives rent-free in my brain: “is
-    this the new normal?” So I began building, starting with HTML and CSS. Basic
-    static pages mounted on git pages. And mind you, this was all before LLM's
-    and AI were even publicly accessible so this revelation really felt magical.
-    Magical enough for me to go headfirst into the world of programming and take
-    a deep dive away from the world of education. Since then, it's been a
-    never-ending journey of humbling myself and learning; discovering what I can
-    do with my newfound talents to make technical work accessible for everyone
-    in the room — including “right-brained only” people like myself. Read about
-    my full journey{" "}
+    But anyways, it literally took something as disruptive as that to shake up
+    my life in education and make think outside the box. Coding. I was always
+    convinced that I was a “right-brained” thinker, that numbers and computers
+    were scary. But scarier than numbers and computers were never-ending zoom
+    classrooms and last minute administrative directives forced on schools by
+    government mandates. So I began building, starting with HTML and CSS. Basic
+    static pages mounted on git pages. And to my surprise, my pages worked. Mind
+    you, this was all before LLM's and AI were even publicly accessible so this
+    revelation really felt magical. Magical enough for me to go headfirst into
+    the world of programming and take a deep dive away from the world of
+    education. Since then, it's been a never-ending journey of humbling myself
+    and learning; discovering what I can do with my newfound talents to make
+    technical work accessible for everyone in the room — including
+    “right-brained only” people like myself. Read about my full journey{" "}
     <a
       href="https://japan-dev.com/blog/landing-my-first-developer-job-as-a-coding-bootcamp-grad"
       style={{ textDecoration: "none", color: "inherit" }}
