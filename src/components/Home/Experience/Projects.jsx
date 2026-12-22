@@ -17,7 +17,7 @@ const Projects = () => {
               "Next JS, Typescript, Tailwind, GraphQL",
               "A Japan-based travel company offering multilingual culinary and cultural tour experiences",
             ]}
-            backDescription="Led migration from WordPress to a custom Next.js application, doubling performance and SEO scores. Streamlined a 3-page checkout flow into a single-page experience, increasting direct sales conversions by 60%. Built a client-side analytics pipeline, AI-powered search, and a company-wide design system."
+            backDescription="Led migration from WordPress to a custom Next.js application, doubling performance and SEO scores. Streamlined a 3-page checkout flow into a single-page experience, increasing direct sales conversions by 60%. Built a client-side analytics pipeline, AI-powered search, and a company-wide design system."
             backHeading="My Involvement"
             btnText="Website"
           />
