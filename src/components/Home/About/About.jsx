@@ -26,7 +26,7 @@ const ABOUT_TEXT_SECOND_SECTION = (
   <>
     It started with a pandemic. I'm sure you know which one. But anyways, it
     literally took something as disruptive as that to shake up my life in
-    education and make think outside the box. Coding. I was always convinced
+    education and make me think outside the box. Coding. I was always convinced
     that I was a “right-brained” thinker, that numbers and computers were scary.
     But scarier than that were never-ending zoom classrooms and last minute
     administrative directives forced on schools by government mandates. So I
