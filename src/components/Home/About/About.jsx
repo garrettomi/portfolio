@@ -1,11 +1,54 @@
 import AboutText from "./AboutText/AboutText";
 import AboutComposition from "./AboutComposition/AboutComposition";
 
-const ABOUT_TEXT_FIRST_SECTION =
-  "Hi, I'm Garrett — a software engineer from the San Francisco Bay Area who's been living in Japan for the past seven years. As a 4th generation Japanese American, moving to Japan was a way to get closer to my ancestral roots, and it's become home. I live in Kamakura with my wife, son, and second child on the way. When I'm not coding, I'm roasting coffee at home, walking along the Shonan coast, and reading books. If it's not code-related, hit me up if you want to know my favorite coffee shops in the area or what I've been reading lately!";
-
-const ABOUT_TEXT_SECOND_SECTION =
-  "My path into software started during the pandemic while teaching at an international school. What started as building HTML and CSS static pages for fun pivoted into a full career change. Before writing production code, I spent time at a coding bootcamp as a teaching assistant and technical support lead, helping aspiring developers debug, communicate, and ship. Today, I build production applications in React, TypeScript, and Next.js, but I find the most satisfaction in intertwining my educational background with my newly developed technical skills. Specifically, bridging gaps in teams between implementation and explanation — making technical work legible to everyone in the room.";
+const ABOUT_TEXT_FIRST_SECTION = (
+  <>
+    Hi, I'm Garrett and I'm a software engineer originally from the San
+    Francisco Bay Area, now living in Japan for over seven years. As a 4th
+    generation Japanese American, or yonsei, moving to Japan was my way to get
+    closer to my ancestral roots until it actually became my new home. I live in
+    seaside Kamakura with my wife, son and now newborn daughter since we
+    preferred the beaches and mountains with the hustle and bustle of Tokyo
+    accessible and an arm's reach (you can read more about my move{" "}
+    <a
+      href="https://japan-dev.com/blog/living-and-working-remotely-from-kamakura"
+      style={{ textDecoration: "none", color: "inherit" }}
+    >
+      here
+    </a>
+    ). If I'm not coding, you can find me roasting coffee at home, going for a
+    run along the coast, or reading something related to metafiction or history.
+    On a side note, hit me up if you want to know my favorite coffee shops in
+    the area.
+  </>
+);
+const ABOUT_TEXT_SECOND_SECTION = (
+  <>
+    It started with a pandemic. I'm sure you know which one I'm talking about.
+    But anyways, it literally took something as disruptive as a pandemic to
+    shake up my life in education and make think outside the box. Coding. I was
+    always convinced that I was a “right-brained” thinker, that numbers and
+    computers were scary. But scarier than numbers and computers were the
+    thoughts of a never-ending pandemic and non-stop zoom rooms and the
+    overplayed question that even today still lives rent-free in my brain: “is
+    this the new normal?” So I began building, starting with HTML and CSS. Basic
+    static pages mounted on git pages. And mind you, this was all before LLM's
+    and AI were even publicly accessible so this revelation really felt magical.
+    Magical enough for me to go headfirst into the world of programming and take
+    a deep dive away from the world of education. Since then, it's been a
+    never-ending journey of humbling myself and learning; discovering what I can
+    do with my newfound talents to make technical work accessible for everyone
+    in the room — including “right-brained only” people like myself. Read about
+    my full journey{" "}
+    <a
+      href="https://japan-dev.com/blog/landing-my-first-developer-job-as-a-coding-bootcamp-grad"
+      style={{ textDecoration: "none", color: "inherit" }}
+    >
+      here
+    </a>
+    .
+  </>
+);
 
 const About = () => {
   return (
